@@ -9,6 +9,8 @@ export const CONDITIONS = ['outcome', 'process', 'control'];
 
 export function parseParams(search = (typeof location !== 'undefined' ? location.search : '')) {
   const p = new URLSearchParams(search);
+  // The debug jump menu (synthetic data, skip ahead) only works on a local copy, never on the public site.
+  const local = typeof location === 'undefined' || ['localhost', '127.0.0.1'].includes(location.hostname);
   const fastV = p.get('fast');
   const seed = p.get('seed');
   const cond = p.get('condition');
@@ -17,7 +19,7 @@ export function parseParams(search = (typeof location !== 'undefined' ? location
     turbo: fastV === '2', // test-only: also speeds up memory flashes and pauses
     seed: seed !== null && seed !== '' && Number.isFinite(Number(seed)) ? Number(seed) : null,
     condition: CONDITIONS.includes(cond) ? cond : null,
-    debug: p.get('debug') === '1',
+    debug: local && p.get('debug') === '1',
     fresh: p.get('fresh') === '1',
   };
 }
