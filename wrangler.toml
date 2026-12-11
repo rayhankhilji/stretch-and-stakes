@@ -1,0 +1,29 @@
+name = "stretch-and-stakes"
+main = "worker/src/index.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "./app"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.md"]
+fallthrough = true
+
+[vars]
+MODEL = "claude-opus-5-5"
+
+# Per-IP limit on AI calls (a teardown costs 2 units).
+[[ratelimits]]
+name = "AI_LIMIT"
+namespace_id = "2201"
+simple = { limit = 8, period = 60 }
+
+[observability]
+enabled = true
+
+# Secret (not in this file): ANTHROPIC_API_KEY  ->  npx wrangler secret put ANTHROPIC_API_KEY

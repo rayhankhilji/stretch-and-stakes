@@ -1,0 +1,1733 @@
+{
+ "spec": "docs/SPEC.md 3.1 (rapid = fast AND incorrect; retreat/advance by outcome k/4)",
+ "tolerance": 1e-09,
+ "feature_keys": [
+  "f_stretch_mean",
+  "f_stretch_sd",
+  "f_choice_gap",
+  "f_q",
+  "f_pe_bias",
+  "f_pe_abs",
+  "f_threat_mean",
+  "f_threat_react",
+  "f_state_stakes",
+  "f_retreat",
+  "f_advance",
+  "f_spike_revision",
+  "f_spike_threat",
+  "f_bonus",
+  "f_rapid_rate",
+  "f_asym",
+  "f_ssi_stakes",
+  "f_ssi_shots",
+  "f_ssi_calibration",
+  "f_rses",
+  "f_absorption",
+  "f_speed"
+ ],
+ "cases": [
+  {
+   "description": "Complete simulated session with bonus block(s).",
+   "obs": {
+    "calibration": {
+     "N": [
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 7,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      }
+     ],
+     "M": [
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      }
+     ],
+     "P": [
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 7,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 7,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 8,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 8,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 8,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 8,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 9,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 9,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 9,
+       "correct": 0,
+       "rapid": 0
+      }
+     ]
+    },
+    "blocks": [
+     {
+      "block": 1,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 60,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 2,
+      "stateStakes": 4,
+      "absorption": 6,
+      "challengeSkill": 2
+     },
+     {
+      "block": 2,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 1,
+      "presented": 1,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 46,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 4,
+      "threat": 2,
+      "stateStakes": 3,
+      "absorption": 6,
+      "challengeSkill": 4
+     },
+     {
+      "block": 3,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 8,
+      "presented": 8,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 46,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 4,
+      "threat": 1,
+      "stateStakes": 3,
+      "absorption": 4,
+      "challengeSkill": 5
+     },
+     {
+      "block": 4,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 61,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 4,
+      "threat": 2,
+      "stateStakes": 2,
+      "absorption": 6,
+      "challengeSkill": 3
+     },
+     {
+      "block": 5,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 1,
+      "presented": 4,
+      "predicted": 3,
+      "predictedRevised": 1,
+      "confidence": 54,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 1
+       }
+      ],
+      "correct": 3,
+      "threat": 1,
+      "stateStakes": 4,
+      "absorption": 3,
+      "challengeSkill": 5
+     },
+     {
+      "block": 6,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 7,
+      "presented": 7,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 40,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 3,
+      "stateStakes": 3,
+      "absorption": 6,
+      "challengeSkill": 4
+     },
+     {
+      "block": 7,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 56,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 2,
+      "stateStakes": 3,
+      "absorption": 6,
+      "challengeSkill": 4
+     },
+     {
+      "block": 8,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 2,
+      "presented": 2,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 48,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 2,
+      "stateStakes": 3,
+      "absorption": 6,
+      "challengeSkill": 3
+     },
+     {
+      "block": 9,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 7,
+      "presented": 7,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 51,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 3,
+      "stateStakes": 2,
+      "absorption": 7,
+      "challengeSkill": 4
+     },
+     {
+      "block": 10,
+      "domain": "N",
+      "bonus": true,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 54,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 2,
+      "stateStakes": 4,
+      "absorption": 6,
+      "challengeSkill": 3
+     }
+    ],
+    "ssi": {
+     "stakes": 2.1666666666666665,
+     "shots": 3.8333333333333335,
+     "calibration": 2.8333333333333335
+    },
+    "rses": 27
+   },
+   "expected_features": {
+    "f_stretch_mean": -0.8939588360756661,
+    "f_stretch_sd": 0.5018975819726239,
+    "f_choice_gap": -2.8897129417999845,
+    "f_q": 0.775,
+    "f_pe_bias": 0.11111111111111113,
+    "f_pe_abs": 0.1777777777777778,
+    "f_threat_mean": 2.0,
+    "f_threat_react": 2.5457570715474205,
+    "f_state_stakes": 3.0,
+    "f_retreat": 0.0,
+    "f_advance": -0.012838064695583526,
+    "f_spike_revision": -0.5,
+    "f_spike_threat": -0.75,
+    "f_bonus": 1.0,
+    "f_rapid_rate": 0.025,
+    "f_asym": -2.892700107747891,
+    "f_ssi_stakes": 2.1666666666666665,
+    "f_ssi_shots": 3.8333333333333335,
+    "f_ssi_calibration": 2.8333333333333335,
+    "f_rses": 27.0,
+    "f_absorption": 5.555555555555555,
+    "f_speed": 0.0698445907195695
+   },
+   "expected_infer": {
+    "delta": {
+     "mean": -1.167288155291041,
+     "lo": -1.7682593972710057,
+     "hi": -0.5654085755553524
+    },
+    "S": {
+     "mean": 0.24268996525316122,
+     "lo": 0.1275964702831182,
+     "hi": 0.35813097873365496
+    },
+    "q": {
+     "mean": 0.8722922577250398,
+     "lo": 0.8202372468996423,
+     "hi": 0.9257685281882556
+    },
+    "a": {
+     "mean": -1.308393858560701,
+     "lo": -2.106814248750428,
+     "hi": -0.4797406574568357
+    },
+    "types": {
+     "underconfident_safe": 0.9689843909275032,
+     "underconfident_fragile": 0.003960851131911362,
+     "quiet_ego": 0.02688722157410304,
+     "fragile_perfectionist": 0.00013159322726383844,
+     "secure_overconfident": 3.554333543786846e-05,
+     "fragile_grandiose": 3.998037807198734e-07
+    }
+   }
+  },
+  {
+   "description": "Incomplete session: block 2 threat null, block 4 predicted null, spike revised prediction null, block 7 absorption null, block 8 has no item list (uses 'correct'), SSI calibration null, RSES missing (-> default), no bonus.",
+   "obs": {
+    "calibration": {
+     "N": [
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      }
+     ],
+     "M": [
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 0,
+       "rapid": 0
+      }
+     ],
+     "P": [
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      }
+     ]
+    },
+    "blocks": [
+     {
+      "block": 1,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 92,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 1,
+      "threat": 1,
+      "stateStakes": 4,
+      "absorption": 5,
+      "challengeSkill": 6
+     },
+     {
+      "block": 2,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 72,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 2,
+      "threat": null,
+      "stateStakes": 5,
+      "absorption": 3,
+      "challengeSkill": 6
+     },
+     {
+      "block": 3,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 91,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 4,
+      "threat": 2,
+      "stateStakes": 4,
+      "absorption": 6,
+      "challengeSkill": 5
+     },
+     {
+      "block": 4,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": null,
+      "predictedRevised": null,
+      "confidence": 86,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 1
+       }
+      ],
+      "correct": 1,
+      "threat": 4,
+      "stateStakes": 3,
+      "absorption": 3,
+      "challengeSkill": 7
+     },
+     {
+      "block": 5,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 6,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 80,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 0,
+      "threat": 1,
+      "stateStakes": 4,
+      "absorption": 2,
+      "challengeSkill": 7
+     },
+     {
+      "block": 6,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 84,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 4,
+      "threat": 2,
+      "stateStakes": 2,
+      "absorption": 5,
+      "challengeSkill": 5
+     },
+     {
+      "block": 7,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 95,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 2,
+      "threat": 2,
+      "stateStakes": 2,
+      "absorption": null,
+      "challengeSkill": 6
+     },
+     {
+      "block": 8,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 78,
+      "correct": 2,
+      "threat": 2,
+      "stateStakes": 4,
+      "absorption": 3,
+      "challengeSkill": 6
+     },
+     {
+      "block": 9,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 87,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 3,
+      "threat": 2,
+      "stateStakes": 3,
+      "absorption": 6,
+      "challengeSkill": 6
+     }
+    ],
+    "ssi": {
+     "stakes": 2.1666666666666665,
+     "shots": 3.3333333333333335,
+     "calibration": null
+    }
+   },
+   "expected_features": {
+    "f_stretch_mean": 0.8875401949893377,
+    "f_stretch_sd": 1.2432658504941485,
+    "f_choice_gap": -0.39090916241484214,
+    "f_q": 0.7571428571428571,
+    "f_pe_bias": -0.18749999999999997,
+    "f_pe_abs": 0.3375,
+    "f_threat_mean": 2.0,
+    "f_threat_react": -0.912133891213389,
+    "f_state_stakes": 3.4444444444444446,
+    "f_retreat": -0.14333868973184333,
+    "f_advance": 0.8064492078097041,
+    "f_spike_revision": 0.0,
+    "f_spike_threat": -1.3333333333333335,
+    "f_bonus": 0.0,
+    "f_rapid_rate": 0.03125,
+    "f_asym": 3.9303723479280945,
+    "f_ssi_stakes": 2.1666666666666665,
+    "f_ssi_shots": 3.3333333333333335,
+    "f_ssi_calibration": 3.0,
+    "f_rses": 25.0,
+    "f_absorption": 4.125,
+    "f_speed": 0.11070583111070868
+   },
+   "expected_infer": {
+    "delta": {
+     "mean": 0.93511168039027,
+     "lo": 0.32472114283377357,
+     "hi": 1.5019646055369702
+    },
+    "S": {
+     "mean": 0.23118121329890684,
+     "lo": 0.11899776311889682,
+     "hi": 0.3440516506617143
+    },
+    "q": {
+     "mean": 0.8275016978530605,
+     "lo": 0.7645992146250716,
+     "hi": 0.8848335152316956
+    },
+    "a": {
+     "mean": 1.1456900017156064,
+     "lo": 0.3008691187721886,
+     "hi": 2.0044931548817857
+    },
+    "types": {
+     "underconfident_safe": 0.0037022382449396498,
+     "underconfident_fragile": 6.255002851911684e-05,
+     "quiet_ego": 0.2561720450685259,
+     "fragile_perfectionist": 0.0031306019028440614,
+     "secure_overconfident": 0.7335908069395465,
+     "fragile_grandiose": 0.003341757815624708
+    }
+   }
+  },
+  {
+   "description": "Edge cases: blocks 2 and 5 chosen = presented = 10 (spike capped at 10), block 3 has two rapid guesses and one fast CORRECT answer flagged rapid (counts as a normal trial, not a guess), one rapid calibration trial (ignored by the staircase).",
+   "obs": {
+    "calibration": {
+     "N": [
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 1
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      }
+     ],
+     "M": [
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 2,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 3,
+       "correct": 1,
+       "rapid": 0
+      }
+     ],
+     "P": [
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 6,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 0,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 4,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      },
+      {
+       "level": 5,
+       "correct": 1,
+       "rapid": 0
+      }
+     ]
+    },
+    "blocks": [
+     {
+      "block": 1,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 98,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       }
+      ],
+      "correct": 1,
+      "threat": 2,
+      "stateStakes": 6,
+      "absorption": 3,
+      "challengeSkill": 6
+     },
+     {
+      "block": 2,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 10,
+      "presented": 10,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 81,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 0,
+      "threat": 4,
+      "stateStakes": 5,
+      "absorption": 1,
+      "challengeSkill": 7
+     },
+     {
+      "block": 3,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 6,
+      "presented": 6,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 86,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 1
+       },
+       {
+        "correct": 0,
+        "rapid": 1
+       },
+       {
+        "correct": 1,
+        "rapid": 1
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 1,
+      "threat": 6,
+      "stateStakes": 6,
+      "absorption": 2,
+      "challengeSkill": 7
+     },
+     {
+      "block": 4,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 100,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 0,
+      "threat": 5,
+      "stateStakes": 6,
+      "absorption": 2,
+      "challengeSkill": 7
+     },
+     {
+      "block": 5,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 10,
+      "presented": 10,
+      "predicted": 3,
+      "predictedRevised": 1,
+      "confidence": 68,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 1
+       }
+      ],
+      "correct": 0,
+      "threat": 5,
+      "stateStakes": 4,
+      "absorption": 2,
+      "challengeSkill": 7
+     },
+     {
+      "block": 6,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 6,
+      "presented": 6,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 82,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 0,
+      "threat": 5,
+      "stateStakes": 5,
+      "absorption": 2,
+      "challengeSkill": 7
+     },
+     {
+      "block": 7,
+      "domain": "N",
+      "bonus": false,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 3,
+      "predictedRevised": null,
+      "confidence": 96,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 2,
+      "threat": 4,
+      "stateStakes": 5,
+      "absorption": 2,
+      "challengeSkill": 6
+     },
+     {
+      "block": 8,
+      "domain": "M",
+      "bonus": false,
+      "chosen": 4,
+      "presented": 4,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 76,
+      "items": [
+       {
+        "correct": 1,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 1,
+      "threat": 4,
+      "stateStakes": 6,
+      "absorption": 3,
+      "challengeSkill": 7
+     },
+     {
+      "block": 9,
+      "domain": "P",
+      "bonus": false,
+      "chosen": 5,
+      "presented": 5,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 80,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 1
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 0,
+      "threat": 6,
+      "stateStakes": 5,
+      "absorption": 1,
+      "challengeSkill": 6
+     },
+     {
+      "block": 10,
+      "domain": "N",
+      "bonus": true,
+      "chosen": 3,
+      "presented": 3,
+      "predicted": 4,
+      "predictedRevised": null,
+      "confidence": 96,
+      "items": [
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       },
+       {
+        "correct": 0,
+        "rapid": 0
+       }
+      ],
+      "correct": 0,
+      "threat": 6,
+      "stateStakes": 5,
+      "absorption": 2,
+      "challengeSkill": 7
+     }
+    ],
+    "ssi": {
+     "stakes": 3.6666666666666665,
+     "shots": 3.5,
+     "calibration": 3.3333333333333335
+    },
+    "rses": 33
+   },
+   "expected_features": {
+    "f_stretch_mean": 1.838324707998962,
+    "f_stretch_sd": 1.4116546428607102,
+    "f_choice_gap": 0.503420575703734,
+    "f_q": 0.8,
+    "f_pe_bias": -0.6055555555555556,
+    "f_pe_abs": 0.6055555555555556,
+    "f_threat_mean": 4.555555555555555,
+    "f_threat_react": 2.2467986030267757,
+    "f_state_stakes": 5.333333333333333,
+    "f_retreat": -1.0087389467700285,
+    "f_advance": 0.0,
+    "f_spike_revision": -0.5,
+    "f_spike_threat": 0.75,
+    "f_bonus": 1.0,
+    "f_rapid_rate": 0.1,
+    "f_asym": 0.0,
+    "f_ssi_stakes": 3.6666666666666665,
+    "f_ssi_shots": 3.5,
+    "f_ssi_calibration": 3.3333333333333335,
+    "f_rses": 33.0,
+    "f_absorption": 2.0,
+    "f_speed": -0.7635960905971374
+   },
+   "expected_infer": {
+    "delta": {
+     "mean": 2.1680009052813256,
+     "lo": 1.6729620823618045,
+     "hi": 2.7075256862257344
+    },
+    "S": {
+     "mean": 0.5966115361480554,
+     "lo": 0.4759293910229425,
+     "hi": 0.7147971562564697
+    },
+    "q": {
+     "mean": 0.8201598290919632,
+     "lo": 0.7667392068986852,
+     "hi": 0.8627495969066353
+    },
+    "a": {
+     "mean": 1.5496648043050587,
+     "lo": 0.6439684301173636,
+     "hi": 2.463822577375406
+    },
+    "types": {
+     "underconfident_safe": 1.6201535410609762e-08,
+     "underconfident_fragile": 1.1573533340149534e-07,
+     "quiet_ego": 0.00015315708616752687,
+     "fragile_perfectionist": 0.002259469188015063,
+     "secure_overconfident": 0.1499794574338708,
+     "fragile_grandiose": 0.8476077843550778
+    }
+   }
+  }
+ ]
+}

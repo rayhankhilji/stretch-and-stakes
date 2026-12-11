@@ -1,0 +1,121 @@
+{
+ "n_train": 160000,
+ "n_val": 20000,
+ "n_test": 20000,
+ "regression": {
+  "delta": {
+   "r2": 0.844,
+   "rmse": 0.449,
+   "prior_sd": 1.136,
+   "coverage80": 0.804,
+   "mean_width80": 1.138
+  },
+  "S": {
+   "r2": 0.919,
+   "rmse": 0.082,
+   "prior_sd": 0.288,
+   "coverage80": 0.798,
+   "mean_width80": 0.209
+  },
+  "q": {
+   "r2": 0.748,
+   "rmse": 0.046,
+   "prior_sd": 0.091,
+   "coverage80": 0.798,
+   "mean_width80": 0.111
+  },
+  "a": {
+   "r2": 0.695,
+   "rmse": 0.674,
+   "prior_sd": 1.221,
+   "coverage80": 0.799,
+   "mean_width80": 1.736
+  }
+ },
+ "a_diagnostics": {
+  "r2_a_from_true_delta_S": 0.634,
+  "r2_a_from_estimated_delta_S": 0.647,
+  "explanation": "a is linked to delta and S by the prior (Stretch law). If the network's R2 for a is not clearly above r2_a_from_estimated_delta_S, the session itself carries little information about a beyond Stretch and Stakes."
+ },
+ "classification": {
+  "accuracy": 0.747,
+  "ece": 0.0073,
+  "log_loss": 0.605,
+  "brier": 0.345,
+  "confusion_matrix": [
+   [
+    3007,
+    225,
+    430,
+    27,
+    6,
+    0
+   ],
+   [
+    238,
+    3115,
+    51,
+    444,
+    1,
+    10
+   ],
+   [
+    424,
+    48,
+    1697,
+    134,
+    427,
+    18
+   ],
+   [
+    40,
+    438,
+    119,
+    1715,
+    52,
+    517
+   ],
+   [
+    7,
+    1,
+    468,
+    42,
+    2656,
+    207
+   ],
+   [
+    1,
+    4,
+    17,
+    458,
+    206,
+    2750
+   ]
+  ],
+  "labels": [
+   "underconfident_safe",
+   "underconfident_fragile",
+   "quiet_ego",
+   "fragile_perfectionist",
+   "secure_overconfident",
+   "fragile_grandiose"
+  ],
+  "class_frequencies": [
+   0.185,
+   0.193,
+   0.137,
+   0.144,
+   0.169,
+   0.172
+  ],
+  "val_ece": 0.0095,
+  "accuracy_stretch_band": 0.803,
+  "accuracy_stakes_half": 0.929
+ },
+ "identifiable": {
+  "delta": true,
+  "S": true,
+  "q": true,
+  "a": false
+ }
+}

@@ -1,0 +1,12 @@
+node_modules/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+.wrangler/
+dev/screens/
+__pycache__/
+*.pyc
+model/cache/
+model/*.npz
+.DS_Store

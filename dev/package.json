@@ -1,0 +1,19 @@
+{
+  "name": "ssa-dev",
+  "private": true,
+  "type": "module",
+  "description": "Dev server and tests for the Stretch-Stakes Assessment front-end",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test_unit.mjs && node e2e.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
